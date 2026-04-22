@@ -1,0 +1,5 @@
+{
+  "name": "dogfood-stack5-chat",
+  "framework": "nextjs",
+  "hosting": "dynamic"
+}
